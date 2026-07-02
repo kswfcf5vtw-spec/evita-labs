@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(brew list *)",
+      "Bash(gh auth *)",
+      "Bash(brew install *)",
+      "Bash(curl -sL https://github.com/cli/cli/releases/download/v2.61.0/gh_2.61.0_macOS_arm64.tar.gz)",
+      "Bash(tar xz *)",
+      "Bash(sudo mv gh_2.61.0_macOS_arm64/bin/gh /usr/local/bin/)",
+      "Read(//private/tmp/**)",
+      "Bash(curl -sL -o gh.tar.gz https://github.com/cli/cli/releases/download/v2.61.0/gh_2.61.0_macOS_arm64.tar.gz)",
+      "Bash(curl -s https://api.github.com/repos/cli/cli/releases/latest)",
+      "Bash(curl -fsSL https://cli.github.com/install.sh)",
+      "Bash(sh)",
+      "Bash(git init *)",
+      "Bash(git config *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}

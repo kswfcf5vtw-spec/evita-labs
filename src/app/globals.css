@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-evita-50: #f0fdf9;
+  --color-evita-100: #ccfbef;
+  --color-evita-200: #99f6e0;
+  --color-evita-300: #5eead4;
+  --color-evita-400: #2dd4bf;
+  --color-evita-500: #14b8a6;
+  --color-evita-600: #0d9488;
+  --color-evita-700: #0f766e;
+  --color-evita-800: #115e59;
+  --color-evita-900: #134e4a;
+  --color-ink-950: #0a0f14;
+  --color-ink-900: #101720;
+  --color-ink-800: #1a2430;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 antialiased;
+}
